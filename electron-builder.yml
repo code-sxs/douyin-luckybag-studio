@@ -1,0 +1,30 @@
+appId: com.marvis.douyinluckybag
+productName: 福袋工作台
+copyright: Copyright © 2026 Marvis
+directories:
+  buildResources: build
+  output: release
+
+files:
+  - out/**
+  - resources/**
+  - package.json
+
+asarUnpack:
+  - resources/**
+
+win:
+  icon: resources/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+  requestedExecutionLevel: asInvoker
+
+portable:
+  artifactName: LuckyBagStudio-${version}-portable.exe
+  unpackDirName: LuckyBagStudio
+
+# 本地自用，不签名、不自动更新
+publish: null
+npmRebuild: false

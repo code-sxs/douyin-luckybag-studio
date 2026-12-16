@@ -1,0 +1,94 @@
+/**
+ * 设计令牌（单一来源）
+ * 配色与间距全部在此定义，页面/组件禁止写死色值，保证视觉一致性。
+ * 命名遵循「语义 + 层级」：--surface-* 面层、--text-* 文字、--border-* 描边、--accent-* 主色。
+ */
+
+:root {
+  /* 圆角 */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* 间距 */
+  --gap-1: 4px;
+  --gap-2: 8px;
+  --gap-3: 12px;
+  --gap-4: 16px;
+  --gap-5: 24px;
+  --gap-6: 32px;
+
+  /* 字号 */
+  --font-xs: 12px;
+  --font-sm: 13px;
+  --font-md: 14px;
+  --font-lg: 16px;
+  --font-xl: 20px;
+  --font-2xl: 26px;
+
+  /* 动效 */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur-mid: 220ms;
+
+  /* 布局尺寸 */
+  --titlebar-h: 46px;
+  --sidebar-w: 216px;
+  --sidebar-w-collapsed: 68px;
+}
+
+/* 深色主题（默认） */
+:root,
+[data-theme='dark'] {
+  --accent: #6366f1;
+  --accent-soft: rgba(99, 102, 241, 0.16);
+  --accent-strong: #818cf8;
+  --cyan: #22d3ee;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --bg: #0b0d13;
+  --surface-1: #12151e;
+  --surface-2: #171b26;
+  --surface-3: #1e2330;
+  --surface-hover: #232939;
+
+  --text-1: #eef1f8;
+  --text-2: #a8b0c2;
+  --text-3: #6f7789;
+
+  --border-1: #232836;
+  --border-2: #2f3648;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+  --glass: rgba(18, 21, 30, 0.82);
+}
+
+/* 浅色主题 */
+[data-theme='light'] {
+  --accent: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.1);
+  --accent-strong: #4338ca;
+  --cyan: #0891b2;
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+
+  --bg: #f4f6fb;
+  --surface-1: #ffffff;
+  --surface-2: #f8f9fd;
+  --surface-3: #eef1f8;
+  --surface-hover: #e9edf7;
+
+  --text-1: #161a23;
+  --text-2: #5a6379;
+  --text-3: #8d95a8;
+
+  --border-1: #e3e7f0;
+  --border-2: #d3d9e6;
+
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.06);
+  --glass: rgba(255, 255, 255, 0.86);
+}
