@@ -6,7 +6,7 @@
 >
 > 完整设计、配置字段、架构数据流、识别策略、踩坑清单、合规风险与接手路径，**请读 [`docs/HANDOFF.md`](docs/HANDOFF.md)——那是本项目的唯一事实来源（源码优先）**。
 >
-> 产品规划与商业计划：[`docs/PRODUCT-ROADMAP.md`](docs/PRODUCT-ROADMAP.md)（下一步 / 未完成功能清单 / Non-Goals）· [`docs/COMMERCIAL-PLAN.md`](docs/COMMERCIAL-PLAN.md)（合规优先的商业化计划）。参与贡献前请先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+> 规划与商业方向：[`docs/PRODUCT-ROADMAP.md`](docs/PRODUCT-ROADMAP.md)（未实现清单 / 二开风险切割）· [`docs/COMMERCIAL-PLAN.md`](docs/COMMERCIAL-PLAN.md)（合规优先的商业化方向）。参与贡献前请先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 快速开始
 
